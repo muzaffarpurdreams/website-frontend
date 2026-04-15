@@ -36,14 +36,13 @@ This project is built using:
 
 ### Environment
 
-Create a `.env` file from `.env.example` and set:
+Create a `.env.local` file from `.env.example` and set:
 
 ```sh
-VITE_STRAPI_URL=https://dreams-cms.onrender.com
-VITE_STRAPI_TOKEN=
+NEXT_PUBLIC_API_URL=https://dreams-cms-zyn8.onrender.com
 ```
 
-For Vercel production, configure `VITE_STRAPI_URL` in the Vercel dashboard to point at the Render Strapi backend.
+For production, configure `NEXT_PUBLIC_API_URL` in your hosting provider to point at the Render Strapi backend.
 
 ## Project Structure
 

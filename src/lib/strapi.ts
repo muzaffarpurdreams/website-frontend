@@ -1,20 +1,9 @@
-const normalizeBaseUrl = (value: string) => value.replace(/\/+$/, "");
-const DEFAULT_STRAPI_URL = "https://dreams-cms.onrender.com";
+import { API_URL } from "@/config/api";
+
 const STRAPI_REQUEST_TIMEOUT_MS = 15000;
 const STRAPI_MAX_RETRIES = 4;
-
-const resolveStrapiUrl = () => {
-  const configuredUrl = import.meta.env.VITE_STRAPI_URL?.trim();
-
-  if (configuredUrl) {
-    return normalizeBaseUrl(configuredUrl);
-  }
-
-  return DEFAULT_STRAPI_URL;
-};
-
-export const STRAPI_URL = resolveStrapiUrl();
-export const STRAPI_TOKEN = import.meta.env.VITE_STRAPI_TOKEN || "";
+export const STRAPI_URL = API_URL;
+export const STRAPI_TOKEN = "";
 
 const sleep = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
 
